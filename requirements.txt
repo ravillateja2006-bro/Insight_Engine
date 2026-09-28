@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+python-pptx
+python-docx
+google-generativeai
+openpyxl
